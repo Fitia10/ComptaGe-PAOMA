@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="light"] {
+  /* Mode clair — Couleurs officielles du logo Paositra Malagasy */
+  --color-brand: #004387;             /* Bleu institutionnel PAOMA (logo) */
+  --color-brand-hover: #00356F;
+  --color-surface-primary: #F8FAFC;   /* Fond de page très clair */
+  --color-surface-card: #FFFFFF;      /* Fond de carte / panneau */
+  --color-surface-secondary: #EDF2F7; /* Surface secondaire */
+  --color-text-primary: #0F172A;      /* Texte principal ardoise foncée */
+  --color-text-secondary: #475569;    /* Texte secondaire */
+  --color-border: #CBD5E1;            /* Bordures et séparateurs */
+  --color-accent: #FFD600;            /* Jaune d'or postal PAOMA (logo) */
+  --color-accent-hover: #E5C000;      /* Jaune postal légèrement assombri */
+  --color-accent-soft: rgba(255, 214, 0, 0.15); /* Halos / reflets */
+  --color-status-success: #00A544;    /* Succès / validé */
+  --color-status-alert: #E3161B;      /* Rouge PAOMA (alerte / écart / logo) */
+  --color-status-info: #004387;       /* Bleu PAOMA info */
+}
+
+[data-theme="dark"] {
+  /* Mode sombre recalibré avec accents logo PAOMA */
+  --color-brand: #3B82F6;             /* Bleu lumineux pour le mode sombre */
+  --color-brand-hover: #60A5FA;
+  --color-surface-primary: #0B111E;   /* Fond de page bleu nuit profond */
+  --color-surface-card: #131D2E;      /* Surface de carte nuit */
+  --color-surface-secondary: #1E293B; /* Surface secondaire sombre */
+  --color-text-primary: #F1F5F9;      /* Texte principal clair */
+  --color-text-secondary: #94A3B8;    /* Texte secondaire atténué */
+  --color-border: #243247;            /* Bordures / séparateurs sombres */
+  --color-accent: #FFD600;            /* Jaune d'or PAOMA */
+  --color-accent-hover: #FFE033;
+  --color-accent-soft: rgba(255, 214, 0, 0.2);
+  --color-status-success: #22C55E;    /* Succès */
+  --color-status-alert: #EF4444;      /* Alerte */
+  --color-status-info: #38BDF8;       /* Information */
+}
+
+/* Règle obligatoire pour les montants comptables */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
