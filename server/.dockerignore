@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+env/
+
+# Secrets / config locale
+.env
+.env.*
+!.env.example
+
+# Outils de dev / docs agents
+.agents/
+.claude/
+graphify-out/
+skills-lock.json
+*.md
+
+# Divers
+*.sqlite3
+*.db
+*.log
+.git
+.gitignore
+.idea/
+.vscode/
+Dockerfile
+.dockerignore
+staticfiles/
